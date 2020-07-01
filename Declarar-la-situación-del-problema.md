@@ -1,0 +1,1 @@
+# Declarar la situación del problema 
