@@ -1,1 +1,2 @@
 # Declarar la situación del problema 
+En nuestro corregimiento hemos evidenciado la falta de información a la hora de una celebración importante como lo es nuestra cultura silletera, la gente interesada en conocer o visitar nuestro corregimiento. Creemos que una página web sería una solución más práctica y dinámica para nuestros visitantes.
