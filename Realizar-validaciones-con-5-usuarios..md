@@ -1,0 +1,1 @@
+# Validaciones Cuadrante 2.
