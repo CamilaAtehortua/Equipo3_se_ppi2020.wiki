@@ -4,5 +4,3 @@ En el Corregimiento Santa Elena se ha evidenciado la falta de información para 
 
 
 
-En la población del corregimiento de Santa Elena muchos de los turistas en la feria de las flores  desean asistir a los eventos que se presentarán en el corregimiento, pero ellos no tienen información de las fechas, ubicación y horarios importantes de dichos eventos. La idea es 
-que los turistas puedan inscribirse en los eventos que la página les mostrará. Les mostrará la información del evento, fecha, lugar y horarios.
